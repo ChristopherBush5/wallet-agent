@@ -1,0 +1,3 @@
+opportunity_id,customer_id,customer_name,product_or_service,stage,estimated_value,expected_close_date,segment,region
+OPP001,C001,Example Corp,Service B,Proposal,75000,2025-03-31,Key Account,Northeast
+OPP002,C003,New Prospect,Product A,Qualification,120000,2025-06-30,Mid-Market,Midwest

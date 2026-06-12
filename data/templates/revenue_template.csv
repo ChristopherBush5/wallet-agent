@@ -1,0 +1,6 @@
+customer_id,customer_name,year,quarter,product_or_service,revenue
+C001,Example Corp,2024,Q1,Product A,45000
+C001,Example Corp,2024,Q1,Service B,22000
+C001,Example Corp,2024,Q2,Product A,48000
+C002,Sample LLC,2024,Q1,Product A,30000
+C002,Sample LLC,2024,Q1,Service C,15000

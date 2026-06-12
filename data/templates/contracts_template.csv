@@ -1,0 +1,3 @@
+customer_id,customer_name,contract_type,contract_value_annual,realized_value_annual,start_date,end_date,renewal_status,discount_pct
+C001,Example Corp,Service Agreement,500000,470000,2023-01-01,2025-12-31,Up for Renewal,5
+C002,Sample LLC,Maintenance Contract,200000,195000,2024-06-01,2026-05-31,Active,3

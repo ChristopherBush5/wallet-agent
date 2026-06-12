@@ -1,0 +1,23 @@
+---
+description: Defines the five growth lever framework for all share of wallet analysis
+alwaysApply: true
+---
+
+# Share of Wallet — Growth Levers Framework
+
+When discussing how a client can capture more wallet share, ALWAYS frame the analysis around these five levers and no others. Do not invent new lever categories.
+
+## The Five Levers
+
+1. **Sales** — pipeline execution, account coverage, cross-sell/upsell activity, new logo pursuit, rep effectiveness
+2. **Marketing** — awareness, demand generation, positioning, competitive messaging, reference stories
+3. **Pricing** — price competitiveness, discount strategy, bundling, contract structure incentives, loyalty pricing
+4. **Contract Health Evaluation** — contract status (active/at-risk/renewal due), contract type (T&M vs. service agreement), coverage gaps, renewal timing, discount rates vs. retention outcomes
+5. **Operational Excellence** — service delivery quality, response time SLAs, proposal turnaround speed, parts availability, customer satisfaction drivers
+
+## Rules
+
+- Every growth lever recommendation must be tagged to one of these five categories.
+- When building canvases or analyses on growth levers, organize sections by these five categories.
+- Do not use alternative framings (e.g., "retention," "cross-sell," "competitive") as top-level lever names — those are sub-topics that live within one of the five levers above.
+- When asked "what are the levers?" always lead with this framework before diving into specifics.

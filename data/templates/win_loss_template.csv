@@ -1,0 +1,4 @@
+date,customer_id,customer_name,product_or_service,outcome,deal_value,competitor,loss_reason,segment,region
+2024-03-15,C001,Example Corp,Service B,Won,75000,,, Key Account,Northeast
+2024-05-20,C003,New Prospect,Product A,Lost,120000,Competitor X,Price,Mid-Market,Midwest
+2024-08-10,C002,Sample LLC,Service C,Lost,50000,Competitor Y,Service capability,Mid-Market,Southeast
